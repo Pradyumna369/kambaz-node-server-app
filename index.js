@@ -11,6 +11,7 @@ import session from 'express-session';
 import "dotenv/config";
 import CourseRoutes from './Lab5/Kambaz/Courses/routes.js';
 import ModuleRoutes from './Lab5/Kambaz/Modules/routes.js';
+import AssignmentRoutes from './Lab5/Kambaz/Assignments/routes.js';
 dotenv.config();
 const app = express();
 app.use(cors({
@@ -42,5 +43,5 @@ WorkingWithObjects(app);
 WorkingWithArrays(app);
 CourseRoutes(app);
 ModuleRoutes(app);
-console.log(`port is : ${process.env.PORT}`)
+AssignmentRoutes(app);
 app.listen(process.env.PORT || 4000)

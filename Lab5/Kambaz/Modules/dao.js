@@ -9,9 +9,7 @@ export function createModule(module) {
 
 export function findModulesForCourse(courseId) {
     const {modules} = Database;
-    console.log("Course ID:", courseId);
     const courseModules = modules.filter((module) => module.course === courseId);
-    console.log("Modules in DAO:", courseModules);
     return courseModules;
 }
 
