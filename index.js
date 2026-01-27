@@ -12,6 +12,7 @@ import "dotenv/config";
 import CourseRoutes from './Lab5/Kambaz/Courses/routes.js';
 import ModuleRoutes from './Lab5/Kambaz/Modules/routes.js';
 import AssignmentRoutes from './Lab5/Kambaz/Assignments/routes.js';
+import EnrollmentRoutes from './Lab5/Kambaz/Enrollments/routes.js';
 dotenv.config();
 const app = express();
 app.use(cors({
@@ -44,4 +45,5 @@ WorkingWithArrays(app);
 CourseRoutes(app);
 ModuleRoutes(app);
 AssignmentRoutes(app);
+EnrollmentRoutes(app);
 app.listen(process.env.PORT || 4000)
