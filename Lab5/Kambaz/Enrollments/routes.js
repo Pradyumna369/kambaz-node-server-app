@@ -16,4 +16,10 @@ export default function EnrollmentRoutes(app) {
             res.status(500).json({error: e.message});
         }
     });
+
+    app.get("/api/courses/enrollments/:userId", (req, res) => {
+        const {userId} = req.params;
+        const enrollments = dao.findEnrollmentsForUser(userId);
+        res.send(enrollments);
+    });
 }

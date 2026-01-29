@@ -12,3 +12,8 @@ export function unenrollUserFromCourse(userId, courseId) {
         (enrollment) => !(enrollment.user === userId && enrollment.course === courseId)
     );
 }
+
+export function findEnrollmentsForUser(userId) {
+    const {enrollments} = Database;
+    return enrollments.filter((enrollment) => enrollment.user === userId);
+}
