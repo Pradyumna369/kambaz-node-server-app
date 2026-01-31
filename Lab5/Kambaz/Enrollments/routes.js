@@ -17,9 +17,15 @@ export default function EnrollmentRoutes(app) {
         }
     });
 
-    app.get("/api/courses/enrollments/:userId", (req, res) => {
+    app.get("/api/users/enrollments/:userId", (req, res) => {
         const {userId} = req.params;
         const enrollments = dao.findEnrollmentsForUser(userId);
+        res.send(enrollments);
+    });
+
+    app.get("/api/courses/enrollments/:courseId", (req, res) => {
+        const {courseId} = req.params;
+        const enrollments = dao.findEnrollmentsForCourse(courseId);
         res.send(enrollments);
     });
 }

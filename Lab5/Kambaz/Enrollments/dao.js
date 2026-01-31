@@ -17,3 +17,8 @@ export function findEnrollmentsForUser(userId) {
     const {enrollments} = Database;
     return enrollments.filter((enrollment) => enrollment.user === userId);
 }
+
+export function findEnrollmentsForCourse(courseId) {
+    const {enrollments} = Database;
+    return enrollments.filter((enrollment) => enrollment.course === courseId);
+}
